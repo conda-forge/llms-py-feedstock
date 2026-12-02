@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: llms-py
-  version: "4.0.30"
+  version: "4.0.31"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 9d8a2747a6b75484f5b4680896d487bc872beb03fc9bee8377be7f60e653b9b3
+  sha256: 2996427405c87028b8d98926395b4835385c1a8381145964eb8808118e7df6f3
 
 build:
   number: 0
